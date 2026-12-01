@@ -69,18 +69,24 @@
 <li><strong>Trips</strong> you record: engine data over time and, if you allow location, the route, lap times and the start and end address.</li>
 <li><strong>Your settings</strong>, such as your adapter, units, warning limits and tracks.</li>
 <li><strong>Your car's VIN</strong>, if the car reports it, to look up which manufacturer codes apply. It is stored only on your iPhone and is never written to logs.</li>
+<li><strong>Your cars and their maintenance</strong>, if you add them: name, licence plate, VIN, odometer readings, maintenance entries, reminders, and the photos and PDFs you attach. Photos are stored without their location data.</li>
 </ul>
-<p>Trip files are stored in the Dashwise folder of the Files app and are excluded from iCloud and iPhone backups. Deleting the app deletes all of this.</p>
+<p>Trip files are stored in the Dashwise folder of the Files app and are excluded from iCloud and iPhone backups. Your cars and their maintenance are included in your iCloud or iPhone backup, so you don't lose your maintenance history when you change phones; Apple stores that backup under your own Apple Account. Deleting the app deletes everything from your iPhone; a backup you made earlier keeps its copy until you delete that backup.</p>
 
 <h2>Permissions</h2>
 <ul>
-<li><strong>Bluetooth:</strong> to connect to your OBD-II adapter. While a trip records, and briefly after you leave the app, the connection stays active in the background.</li>
+<li><strong>Bluetooth:</strong> to connect to your OBD-II adapter. While a trip records, the connection stays active in the background. If you turn on Automatic trips (off by default), it also stays active while the engine runs, and iOS may start Dashwise in the background when your own adapter powers on, so a trip is recorded without opening the app. Dashwise only connects to the adapter you chose.</li>
 <li><strong>Location (While Using the App):</strong> only if you allow it, for the speed, the route of a trip and lap times. Dashwise asks only when you choose a location feature, and keeps recording a trip you started when you switch apps (iOS shows the location indicator then).</li>
+<li><strong>Location (Always), optional:</strong> only if you turn on Automatic trips and then tap Allow at "Route in the background". It lets a trip that starts while Dashwise is in the background record its route. Location is used only while the engine runs or a trip records, and iOS shows the location indicator. Dashwise works fully without it; such a trip then records its route only once Dashwise is open.</li>
+<li><strong>Notifications</strong>, optional: quiet local notifications when an automatic trip starts and is saved, and maintenance reminders you set. They are created on your iPhone; nothing is sent to a server, and they never contain an address, a location or a VIN.</li>
 <li><strong>Local network (Wi-Fi adapters):</strong> to talk to the adapter on its own Wi-Fi network.</li>
 </ul>
 
+<h2>Widget</h2>
+<p>If you add the Dashwise widget (Home Screen, StandBy or CarPlay), Dashwise shares a small file with it on your iPhone: the distance, duration and time of your last or current trip, and the odometer of your active car. It contains no address, location, VIN or car name. The widget can be seen on a locked iPhone and on your car's screen; remove the widget if you don't want that.</p>
+
 <h2>Addresses</h2>
-<p>The trip logbook shows a start and an end address for each trip. To find them, your iPhone sends only the start point and the end point of the trip to Apple, in the same way as the Maps app, and Apple returns the address. This is the only place where location data leaves your iPhone. The route, the time of the trip, your engine data and any name are not sent; Apple handles the lookup under its own privacy policy. The address is stored on your iPhone only, next to the trip, and you can edit it. Without an internet connection or without a location fix, Dashwise tries again later or shows coordinates, or leaves the address empty.</p>
+<p>The trip logbook shows a start and an end address for each trip. To find them, your iPhone sends only the start point and the end point of the trip to Apple, in the same way as the Maps app, and Apple returns the address. This is the only place where location data leaves your iPhone. The route, the time of the trip, your engine data and any name are not sent; Apple handles the lookup under its own privacy policy. The address is stored on your iPhone only, next to the trip, and you can edit it. Without an internet connection or without a location fix, Dashwise tries again later or shows coordinates, or leaves the address empty. You can turn this off with "Look up addresses" in Settings &gt; GPS &amp; Tracks: then nothing is sent to Apple for addresses, and Dashwise keeps only the coordinates.</p>
 
 <h2>Maps</h2>
 <p>The trip detail can show the route on a map from Apple Maps (MapKit); the map tiles come from Apple, under Apple's privacy policy. While that screen is open, your iPhone downloads map images for the area shown, the same way any app with an Apple map does. The route itself, your trips and your engine data are never sent. You can hide the map; Dashwise then draws the route by itself, without loading any map.</p>

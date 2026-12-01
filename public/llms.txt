@@ -5,7 +5,7 @@
 ## What it does
 - Live dashboard: engine speed, road speed, coolant, intake, throttle, load, battery voltage and more, with a segmented rev bar and warnings with your own limits.
 - Fault codes: stored, pending and permanent diagnostic trouble codes (DTCs) with plain-English descriptions, readiness monitors and freeze frame data. Codes can be cleared only with the engine off and after two confirmations.
-- Trip logbook: automatic or manual trip recording with distance, duration, top speed, route and start and end addresses. Export to GPX, VBO or CSV. A dedicated export for mileage claims is coming soon.
+- Trip logbook: automatic or manual trip recording with distance, duration, top speed, route and start and end addresses. Export to GPX, VBO or CSV, and a mileage log (CSV) with start and end addresses for mileage claims.
 - Track days: GPS lap timing with own start/finish and sector lines, best and last lap, live delta, shift light.
 - Lock Screen and CarPlay: a Live Activity shows a key value and warnings.
 - Built-in simulator to try the app without a car or adapter.
