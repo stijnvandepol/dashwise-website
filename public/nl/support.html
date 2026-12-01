@@ -70,7 +70,7 @@
       "name": "Heb ik een account of internetverbinding nodig?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Je hebt geen account nodig. Dashwise praat zonder internet met je adapter. Je iPhone gaat alleen online voor twee dingen, beide via Apple: kaartbeelden zolang de kaart van een rit in beeld is, en het opzoeken van het start- en eindadres van een rit. Zie het privacybeleid."
+        "text": "Je hebt geen account nodig. Dashwise praat zonder internet met je adapter. Je iPhone gaat alleen online voor twee dingen, beide via Apple en beide uit tot je ze aanzet: kaartbeelden zolang de kaart van een rit in beeld is, en het opzoeken van het start- en eindadres van een rit. Zie het privacybeleid."
       }
     },
     {
@@ -105,17 +105,19 @@
 
 <h2 id="contact">Contact</h2>
 <p>E-mail: <a href="mailto:info@getdashwise.nl">info@getdashwise.nl</a></p>
+<p><a class="btn" href="mailto:info@getdashwise.nl?subject=Dashwise%20probleemmelding&amp;body=Wat%20gebeurde%20er%3A%0A%0A%0AWat%20verwachtte%20je%3A%0A%0A%0AStappen%20om%20het%20opnieuw%20te%20laten%20gebeuren%3A%0A1.%0A2.%0A3.%0A%0AiPhone-model%3A%0AiOS-versie%3A%0ADashwise-versie%20%28Settings%20%3E%20Help%20%3E%20About%29%3A%0AAdapter%20%28merk%2C%20model%2C%20Bluetooth%20LE%20of%20wifi%29%3A%0AAuto%20%28merk%2C%20model%2C%20bouwjaar%2C%20benzine%20of%20diesel%29%3A%0A%0AZet%20je%20VIN%2C%20kenteken%20of%20huisadres%20er%20liever%20niet%20in.%0A">Meld een probleem</a></p>
+<p class="muted">Opent je mail-app met een kort formulier om in te vullen. Er wordt niets verstuurd tot jij op versturen tikt.</p>
 <p>Vermeld je iPhone-model, de iOS-versie, de Dashwise-versie (Settings &gt; Help &gt; About), je adapter (merk en model) en je auto (merk, model, bouwjaar). Ging er iets mis tijdens het verbinden, dan helpt het logboek onder Settings &gt; Debug &gt; Communication log &gt; Export log enorm. Bekijk het voordat je het verstuurt: het bevat de antwoorden van de adapter, nooit je locatie of het chassisnummer (VIN) van je auto.</p>
 
 <h2 id="adapters">Welke OBD2-adapters werken met iPhone</h2>
 <ul>
-<li><strong>Werkt:</strong> ELM327-compatibele adapters met <strong>Bluetooth LE</strong> (bijvoorbeeld Konnwei KW905, Vgate vLinker MC+, OBDLink CX) of <strong>Wi-Fi</strong> (maak eerst verbinding met het Wi-Fi-netwerk van de adapter; meestal 192.168.0.10, poort 35000).</li>
+<li><strong>Zou moeten werken:</strong> ELM327-compatibele adapters met <strong>Bluetooth LE</strong> (getest: Konnwei KW905; werkt naar verwachting ook: Vgate vLinker MC+, OBDLink CX) of <strong>Wi-Fi</strong> (maak eerst verbinding met het Wi-Fi-netwerk van de adapter; meestal 192.168.0.10, poort 35000).</li>
 <li><strong>Werkt niet:</strong> Bluetooth Classic-adapters zonder Apple's "Made for iPhone"-chip (de meeste "v1.5"- en "v2.1"-kopieën, OBDLink LX, Vgate iCar2). Dat is een beperking van iOS, niet van Dashwise.</li>
 <li><strong>Nog niet:</strong> de OBDLink MX+ heeft wel de "Made for iPhone"-chip, maar Dashwise ondersteunt hem nog niet.</li>
 </ul>
 
 <h2 id="simulator">Uitproberen zonder auto</h2>
-<p>Kies "Simulator" onder Settings &gt; Adapter en tik op Connect. De simulator draait een virtuele motor, dus de pagina's Dash, Sensors, Diag, Trips en Track werken allemaal met gesimuleerde data.</p>
+<p>Kies "Simulator" onder Settings &gt; Adapter en tik op Connect. De simulator draait een virtuele motor, dus de pagina's Dash, Diag, Trips en Track en All sensors in Settings werken met gesimuleerde data.</p>
 
 <h2 id="faq">Veelgestelde vragen</h2>
 <div class="faq">
@@ -126,7 +128,7 @@
 <details><summary>Kan Dashwise mijn motorstoringslampje uitzetten?</summary>
 <p>Ja, onder Diag, maar alleen met de motor uit en het contact aan, en na twee bevestigingen. Wissen zet ook de gereedheidstests (readiness monitors) terug, die een keuring kan controleren. Los eerst de oorzaak op.</p></details>
 <details><summary>Heb ik een account of internetverbinding nodig?</summary>
-<p>Je hebt geen account nodig. Dashwise praat zonder internet met je adapter. Je iPhone gaat alleen online voor twee dingen, beide via Apple: kaartbeelden zolang de kaart van een rit in beeld is, en het opzoeken van het start- en eindadres van een rit. Zie het <a href="/nl/privacy">privacybeleid</a>.</p></details>
+<p>Je hebt geen account nodig. Dashwise praat zonder internet met je adapter. Je iPhone gaat alleen online voor twee dingen, beide via Apple en beide uit tot je ze aanzet: kaartbeelden zolang de kaart van een rit in beeld is, en het opzoeken van het start- en eindadres van een rit. Zie het <a href="/nl/privacy">privacybeleid</a>.</p></details>
 <details><summary>Kan ik het uitproberen zonder auto?</summary>
 <p>Ja. Kies "Simulator" onder Settings &gt; Adapter en tik op Connect.</p></details>
 </div>

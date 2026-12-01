@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dashwise - OBD2 app iPhone: dashboard &amp; rittenregistratie</title>
-<meta name="description" content="OBD2 app voor iPhone met een Bluetooth- of Wi-Fi-OBD-adapter: live motordata, foutcodes uitlezen en een rittenregistratie. Geen account, geen tracking.">
+<meta name="description" content="OBD2 app voor iPhone met een Bluetooth LE- of Wi-Fi-OBD-adapter: live motordata, foutcodes uitlezen en een rittenregistratie. Geen account, geen tracking.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#0e1013">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dashwise">
 <meta property="og:title" content="Dashwise - OBD2 app iPhone: dashboard &amp; rittenregistratie">
-<meta property="og:description" content="OBD2 app voor iPhone met een Bluetooth- of Wi-Fi-OBD-adapter: live motordata, foutcodes uitlezen en een rittenregistratie. Geen account, geen tracking.">
+<meta property="og:description" content="OBD2 app voor iPhone met een Bluetooth LE- of Wi-Fi-OBD-adapter: live motordata, foutcodes uitlezen en een rittenregistratie. Geen account, geen tracking.">
 <meta property="og:url" content="https://getdashwise.nl/nl/">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:locale:alternate" content="en_US">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Dashwise app-icoon met een segmentige toerentalbalk en de tekst Dashwise, OBD2-dashboard en rittenregistratie voor iPhone">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dashwise - OBD2 app iPhone: dashboard &amp; rittenregistratie">
-<meta name="twitter:description" content="OBD2 app voor iPhone met een Bluetooth- of Wi-Fi-OBD-adapter: live motordata, foutcodes uitlezen en een rittenregistratie. Geen account, geen tracking.">
+<meta name="twitter:description" content="OBD2 app voor iPhone met een Bluetooth LE- of Wi-Fi-OBD-adapter: live motordata, foutcodes uitlezen en een rittenregistratie. Geen account, geen tracking.">
 <meta name="twitter:image" content="https://getdashwise.nl/og-image.png">
 <meta name="twitter:image:alt" content="Dashwise app-icoon met een segmentige toerentalbalk en de tekst Dashwise, OBD2-dashboard en rittenregistratie voor iPhone">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -92,6 +92,7 @@
         "GPS-rondetijden met eigen start/finish- en sectorlijnen",
         "Live Activity op het toegangsscherm en CarPlay-dashboard",
         "Waarschuwingen met je eigen grenzen",
+        "Onderhoudslogboek met herinneringen per auto, en een widget",
         "Geen account, geen advertenties, geen tracking"
       ],
       "image": "https://getdashwise.nl/icon-512.png",
@@ -170,11 +171,12 @@
       <h2 id="more-title">Gemaakt voor de weg en de garage.</h2>
     </div>
     <ul class="cols">
-      <li><h3>Waarschuwingen met je eigen grenzen</h3><p>Stel grenzen in voor koelvloeistof, spanning en toerental. Een rustig gekleurd kader, een banner en optioneel een toon laten weten wanneer een waarde buiten bereik komt.</p></li>
+      <li><h3>Waarschuwingen met je eigen grenzen</h3><p>Koelvloeistoftemperatuur, een te lage of te hoge accuspanning, een nieuwe foutcode, het motorstoringslampje en een verbroken verbinding met de adapter. Een rustig gekleurd kader, een banner en optioneel een geluid.</p></li>
       <li><h3>Foutcodes, veilig gewist</h3><p>Opgeslagen, lopende en permanente codes, gereedheidstests en freeze-framedata. Wissen kan alleen met de motor uit en na twee bevestigingen.</p></li>
       <li><h3>Rittenregistratie en kilometerlijst</h3><p>Ritten worden automatisch of handmatig vastgelegd, met route en adressen. Exporteer een kilometerlijst voor je werkgever, of GPX, VBO en CSV.</p></li>
       <li><h3>Rondetijden voor het circuit</h3><p>Je eigen start/finish- en sectorlijnen, beste ronde, laatste ronde, live delta en een schakellicht. Bedoeld voor circuits, niet voor de openbare weg.</p></li>
       <li><h3>Toegangsscherm en CarPlay</h3><p>Een Live Activity toont je belangrijkste waarde en waarschuwingen op het toegangsscherm en in het CarPlay-dashboard.</p></li>
+      <li><h3>Auto's en onderhoud</h3><p>Een onderhoudslogboek per auto met herinneringen voor olie verversen, APK en remvloeistof, en een widget voor het beginscherm, StandBy en CarPlay.</p></li>
       <li><h3>Negen thema's</h3><p>Negen thema's en vijf clusterstijlen voor dag en nacht, je eigen accentkleur, en het scherm waarmee Dashwise opent.</p></li>
     </ul>
   </div>
@@ -190,8 +192,8 @@
     <div>
       <ul class="checks">
         <li>Motordata en ritten staan alleen op je toestel</li>
-        <li>Kaartbeelden komen van Apple Kaarten zolang de kaart van een rit in beeld is; de route zelf wordt nooit verstuurd</li>
-        <li>Alleen het begin- en eindpunt van een rit gaan naar Apple om de adressen op te zoeken</li>
+        <li>De kaart van een rit staat uit tot je hem aanzet; dan komen kaartbeelden van Apple Kaarten, en de route zelf wordt nooit verstuurd</li>
+        <li>Alleen als je dat toestaat, gaan het begin- en eindpunt van een rit naar Apple om de adressen op te zoeken</li>
       </ul>
       <p class="note"><a href="/nl/privacy">Lees het privacybeleid</a></p>
     </div>
@@ -224,13 +226,13 @@
 <details><summary>Werkt Dashwise met mijn auto?</summary>
 <p>Waarschijnlijk wel als je auto een OBD2-aansluiting heeft: dat zijn vrijwel alle benzineauto's vanaf 2001 in de EU (1996 in de VS) en diesels vanaf 2004. Welke waarden je ziet hangt af van wat je auto doorgeeft. Dashwise is getest op een Toyota Corolla (ISO 9141-2, K-line) met een Bluetooth LE-OBD-adapter.</p></details>
 <details><summary>Welke OBD2-adapters werken op iPhone?</summary>
-<p>Een Bluetooth- of Wi-Fi-OBD-adapter. Classic Bluetooth-adapters zonder Apple's "Made for iPhone"-chip kunnen niet met een iPhone verbinden; dat is een beperking van iOS. Zie <a href="/nl/support#adapters">welke adapters werken</a>.</p></details>
+<p>Een Bluetooth LE- of Wi-Fi-OBD-adapter. Classic Bluetooth-adapters zonder Apple's "Made for iPhone"-chip kunnen niet met een iPhone verbinden; dat is een beperking van iOS. Zie <a href="/nl/support#adapters">welke adapters werken</a>.</p></details>
 <details><summary>Kan ik met Dashwise foutcodes uitlezen en wissen?</summary>
 <p>Ja. Dashwise leest opgeslagen, lopende en permanente foutcodes (DTC's) uit met een heldere omschrijving, plus de gereedheidstests en freeze-framedata. Wissen kan alleen met de motor uit en na twee bevestigingen.</p></details>
 <details><summary>Kan ik Dashwise gebruiken als rittenregistratie?</summary>
 <p>Ja. Dashwise legt ritten automatisch of handmatig vast, met afstand, duur, topsnelheid, route en start- en eindadres, en exporteert ze naar GPX, VBO of CSV, plus een kilometerlijst die je naar je werkgever stuurt.</p></details>
 <details><summary>Verzamelt Dashwise mijn gegevens?</summary>
-<p>Nee. Er is geen account, geen analytics, geen advertenties en geen tracking. Motordata en ritten blijven op je iPhone. Alleen het begin- en eindpunt van een rit gaan naar Apple om de adressen op te zoeken. Zie het <a href="/nl/privacy">privacybeleid</a>.</p></details>
+<p>Nee. De Dashwise-app heeft geen account, geen analytics, geen advertenties en geen tracking, en wij ontvangen niets van de gegevens die de app vastlegt. Die gegevens staan op je iPhone. Alleen als je dat toestaat, gaan het begin- en eindpunt van een rit naar Apple om het adres op te zoeken, en kaartbeelden worden van Apple geladen zolang de kaart van een rit aanstaat en in beeld is. Zie het <a href="/nl/privacy">privacybeleid</a>.</p></details>
 <details><summary>Is er een Android-versie?</summary>
 <p>Nog niet. Er komt een Android-versie die eruitziet en werkt als de iPhone-app.</p></details>
 </div>

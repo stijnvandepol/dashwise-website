@@ -140,7 +140,7 @@ You need a Linux server with Docker, the Docker Compose plugin and a reverse pro
    ```
 
    Caddy writes no access log unless you add a `log` directive; keep it that way, because the privacy
-   page promises logs without IP addresses.
+   page says our own server keeps no access logs (nginx has `access_log off;`).
 
 5. **First deploy:** Actions > Deploy > Run workflow. Then check:
 
@@ -218,11 +218,11 @@ request could run code on your server.
       comment) in the footer of all six pages, and in `privacy.html` and `nl/privacy.html`
       (address, KvK number). The btw-id is the VAT id, not the BSN-based number.
 - [ ] Fill in `[mail provider]` in both privacy pages (`TODO: mail provider`).
-- [ ] TODO: log rotation. The privacy pages promise logs are kept at most 14 days and nginx logs to
-      stdout/stderr, so set the Docker log driver on the server, for example in `compose.yaml`:
-      `logging: {driver: json-file, options: {max-size: "10m", max-file: "3"}}`, and check that the log
-      size and rotation stay within 14 days. The access log has no IP addresses, but the reverse proxy
-      on the host has its own logs: configure those without IP addresses too, or adjust the privacy text.
+- [ ] Logs: the privacy pages say our own server keeps no access logs. nginx has `access_log off;`;
+      check that cloudflared and any reverse proxy on the host keep no request logs either.
+- [ ] Cloudflare dashboard: turn off Network Error Logging (NEL), Email Address Obfuscation and Web
+      Analytics, so the site adds no Cloudflare reports or scripts (the privacy pages promise no
+      third-party scripts).
 - [ ] Switch the security contact to security@getdashwise.nl when that address exists (`security.txt`,
       both support pages, both privacy pages).
 - [ ] Add real screenshots at the screenshot slots.
