@@ -1,6 +1,6 @@
 # Dashwise
 
-> Dashwise is an iPhone app (iOS 26 or later) that reads live engine data from an ELM327 OBD-II adapter over Bluetooth LE or Wi-Fi. It shows a live dashboard, reads fault codes, keeps a trip logbook and a maintenance log for your cars, and times laps on a circuit. No account, no analytics, no ads, no tracking; the data it records is stored on the iPhone and never sent to the maker. An Android version will follow. Made by Stijn van de Pol (Netherlands). Contact: info@getdashwise.nl
+> Dashwise is an iPhone app (iOS 26 or later) that reads live engine data from an ELM327 OBD-II adapter over Bluetooth LE or Wi-Fi. It shows a live dashboard, reads fault codes, keeps a trip logbook and a maintenance log for your cars, and times laps on a circuit. No account, no analytics, no ads, no tracking; the data it records is stored on the iPhone and never sent to the maker. Free on the App Store: https://apps.apple.com/nl/app/dashwise/id6827882108 (EU storefronts). An Android version will follow. Made by Stijn van de Pol (Netherlands). Contact: info@getdashwise.nl
 
 ## What it does
 - Live dashboard: engine speed, road speed, coolant, intake, throttle, load, battery voltage and more, with a segmented rev bar.
@@ -22,6 +22,7 @@
 - Engine data and trips stay on the iPhone. Address lookup is off until the user allows it; then only the start and end points of a trip are sent to Apple to look up addresses. The trip map is off by default; when the user turns it on, map images come from Apple Maps while it is shown.
 
 ## Pages
+- [Dashwise on the App Store](https://apps.apple.com/nl/app/dashwise/id6827882108): free download
 - [Home (English)](https://getdashwise.nl/): overview, features and FAQ
 - [Support (English)](https://getdashwise.nl/support): adapters that work, troubleshooting, simulator
 - [Privacy policy (English)](https://getdashwise.nl/privacy)
